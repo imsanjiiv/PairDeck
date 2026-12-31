@@ -1,0 +1,32 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows10.0.22621.0</TargetFramework>
+    <SupportedOSPlatformVersion>10.0.19041.0</SupportedOSPlatformVersion>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <UseWPF>true</UseWPF>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <NoWarn>$(NoWarn);WPF0001;CA1416</NoWarn>
+    <ApplicationIcon>Assets\PairDeck.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <Version>6.13.0</Version>
+    <AssemblyName>PairDeck</AssemblyName>
+    <Product>PairDeck</Product>
+    <AssemblyTitle>PairDeck</AssemblyTitle>
+    <Description>Wireless Android screen casting and control over Wi-Fi Direct</Description>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+    <SelfContained>true</SelfContained>
+    <PublishSingleFile>true</PublishSingleFile>
+    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+    <EnableCompressionInSingleFile>true</EnableCompressionInSingleFile>
+    <DebugType>none</DebugType>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Windows.CsWin32" Version="0.3.*" PrivateAssets="all" />
+    <EmbeddedResource Include="Assets\scrcpy.zip" LogicalName="scrcpy.zip" />
+    <Resource Include="Assets\PairDeck.png" />
+    <InternalsVisibleTo Include="DirectCast.Tests" />
+  </ItemGroup>
+</Project>

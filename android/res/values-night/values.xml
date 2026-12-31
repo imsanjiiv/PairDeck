@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="page">#0F141C</color><color name="surface">#18202B</color><color name="line">#273243</color>
+    <color name="ink">#EAF1FB</color><color name="muted">#A3B4CB</color><color name="tint">#22334B</color><color name="accent">#6AA6FF</color><color name="warn">#FFB184</color><color name="good">#5FD39A</color><color name="danger">#E5483A</color>
+    <bool name="light">false</bool>
+    <style name="App" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/page</item><item name="android:colorAccent">@color/accent</item>
+        <item name="android:statusBarColor">@color/page</item><item name="android:navigationBarColor">@color/page</item>
+        <item name="android:windowLightStatusBar">@bool/light</item><item name="android:windowLightNavigationBar">@bool/light</item>
+        <item name="android:textColorPrimary">@color/ink</item>
+    </style>
+</resources>

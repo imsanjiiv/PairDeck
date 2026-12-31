@@ -1,0 +1,18 @@
+PairDeck bundles the following third-party software:
+
+scrcpy
+  Copyright (C) 2018 Genymobile
+  Copyright (C) 2018-2024 Romain Vimont
+  Licensed under the Apache License, Version 2.0.
+  https://github.com/Genymobile/scrcpy
+  Bundled as windows/Assets/scrcpy.zip and used as the optional
+  screen-off helper that is pushed to the phone over ADB.
+
+ZXing ("Zebra Crossing")
+  Copyright ZXing authors
+  Licensed under the Apache License, Version 2.0.
+  https://github.com/zxing/zxing
+  Used for QR code generation and scanning (supplied at build time).
+
+A copy of the Apache License, Version 2.0 is available at
+https://www.apache.org/licenses/LICENSE-2.0

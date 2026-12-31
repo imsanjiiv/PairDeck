@@ -1,0 +1,21 @@
+# build output
+out/
+bin/
+obj/
+*.apk
+*.exe
+*.aab
+
+# signing material — NEVER commit
+*.jks
+*.keystore
+password.txt
+
+# IDE / OS
+.vs/
+.idea/
+*.user
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

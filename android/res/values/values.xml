@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="control_description">Lets the computer you paired tap, swipe and type on this phone while you share your screen with PairDeck. It turns itself off when sharing stops. Typed text is never stored.</string>
+    <color name="page">#F3F7FD</color><color name="surface">#FFFFFF</color><color name="line">#DCE6F4</color>
+    <color name="ink">#10233F</color><color name="muted">#4C607C</color><color name="tint">#E3EEFD</color><color name="accent">#1F6FEB</color><color name="warn">#A33A00</color><color name="good">#13794A</color><color name="danger">#C42B1C</color>
+    <bool name="light">true</bool>
+    <style name="App" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/page</item><item name="android:colorAccent">@color/accent</item>
+        <item name="android:statusBarColor">@color/page</item><item name="android:navigationBarColor">@color/page</item>
+        <item name="android:windowLightStatusBar">@bool/light</item><item name="android:windowLightNavigationBar">@bool/light</item>
+        <item name="android:textColorPrimary">@color/ink</item>
+    </style>
+</resources>
